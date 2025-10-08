@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="ÏE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio Website | Zenande Cewuka </title>
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet' />
+    <!--css design-->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <!--header design-->
+        <a href="#" class="logo">Portfolio</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <!--nav-->
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!--home section-->
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Zenande Cewuka</h1>
+            <h3> And I'm a <span class="multiple-text"></span></h3>
+            <p> With an interest in software development, cybersecurity and AI. </p>
+            <p>An interest with turning ideas into things that actually work (most of the time).</p>
+            <p>My goal? Keep learning, keep buiding, and have fun doing it</p>
+
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/zenande-cewuka-556888290"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/xen-c"><i class='bx bxl-github'></i></a>
+
+            </div>
+            <a href="documents/cv.pdf" class="btn">Download CV</a>
+        </div>
+
+        <div class="home-img">
+            <img src="images/photo.png" alt="" />
+        </div>
+    </section>
+
+    <!--about section-->
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/aboutphoto.jpg" alt="" />
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Computer Science Graduate</h3>
+            <p>
+                an Information Technology graduate with a specialisation in Computer Science, and a strong fascination
+                with how technology can make everyday life simpler, smarter, and more connected.
+            </p>
+
+            <br />
+            <div id="MoreContent" style="display: none">
+                <p>
+                    My journey into tech started with curiosity, I've always been imtrigued by how digital systems work behind
+                    the scenes. That curiosity soon turned into a passion once I wrote my first few lines of code and realised how a simple idea
+                    can come to life on a screen. Since then, I've been hooked on creating solutions that blend logic, creativity and impact.
+
+                    I've explored projects that challenge both my technical and analytical sides, like deloping a C# Snake game (yes the nostalgic one!).
+                    I'm also passionate about cybersecurity and risk management, where I get to think critically about how we protect what matters
+                    most in a digital world.
+                </p>
+                <br />
+                <p>
+                    When I'm not coding, you'll probably find me menntoring high school students interested in tech, reading a good sci-fi novel,
+                    or hiking to recharge and spark new ideas.
+                </p>
+                <br />
+                <p>A few fun facts: </p>
+                <p>🌸I believe growth happens just outside your comfort zone.</p>
+                <p>🌸I have a soft spot for projects that blend tech and community impact.</p>
+                <p>🌸My best ideas tend to appear after a cup (or three) of coffee.</p>
+                <br />
+                <p>
+                    I'm on a mission to grow, innovate and contribute to Africa's digital transformation, one project, one idea and
+                    one line of code at a time.
+                </p>
+            </div>
+
+            <a id="readMoreBtn" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!--skills section-->
+
+    <section class="skills" id="skills">
+        <h2 class="heading"> My <span>Skills</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3> Programming Languages </h3>
+                <h4>Languages I've worked with during my studies and personal projects.</h4>
+                <p> <a class="skillsbtn">C#</a>    <a class="skillsbtn">JavaScript</a>     <a class="skillsbtn">SQL</a></p>
+                <p><a class="skillsbtn">HTML/CSS</a>     <a class="skillsbtn">Python</a></p>
+            </div>
+
+            <div class="services-box">
+                <i class='bx bx-bar-chart-alt'></i>
+                <h3> Frameworks &amp; Tools </h3>
+                <h4> Development frameworks and tools I use for building applications</h4>
+                <p> <a class="skillsbtn">.NET Core</a>     <a class="skillsbtn">ASP.NET</a></p>
+                <p>  <a class="skillsbtn">Git</a>     <a class="skillsbtn">VS Code</a></p>
+            </div>
+
+            <div class="services-box">
+                <i class='bx bx-palette'></i>
+                <h3> Core Competencies </h3>
+                <h4> Technical concepts and soft skills developed through education</h4>
+                <p> <a class="skillsbtn">Data Structures &amp; Algorithms </a>     <a class="skillsbtn">Object-Oriented Programming</a>     <a class="skillsbtn">Analytical Thinking</a></p>
+                <p>  <a class="skillsbtn">Team Collaboration</a>     <a class="skillsbtn">Communication</a>      <a class="skillsbtn">Continuous Learning</a></p>
+                <p> <a class="skillsbtn">Adaptability</a></p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--portfolio section-->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+        <div class="portfolio-container">
+
+            <div class="portfolio-box">
+                <img src="image/portfoliowebsite.png" alt="" />
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Portfolio web design using HTML, CSS and JavaScript</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="image/snakegame.jpg" alt="" />
+                <div class="portfolio-layer">
+                    <h4>C# Snake Game</h4>
+                    <p>Snake Game designed and coded using C#</p>
+                    <a href="https://github.com/xen-c/Snake-Game-Updated"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+
+        <p> </p>
+        <p> </p>
+
+        <h2 class="heading">Latest <span>Certificate</span></h2>
+        <div class="portfolio-container">
+
+            <div class="portfolio-box">
+                <img src="image/IMG_5126.jpg" alt="" />
+                <div class="portfolio-layer">
+                    <h4>QuantifyYourFuture Certificate</h4>
+                    <p>Certificate of completion for the data science virtual internship</p>
+                </div>
+            </div>
+
+
+            <div class="portfolio-box">
+                <img src="image/IMG_5127.PNG" alt="" />
+                <div class="portfolio-layer">
+                    <h4>CISCO Certification</h4>
+                    <p>Introduction to Cybersecurity certification <p>
+                        <a href="https://www.credly.com/badges/d0ae440f-60e6-4f87-95f8-5c2cbf627f8e/linked_in_profile"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--contact section-->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="https://formspree.io/f/mkgqvvap" method="POST">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" />
+                <input type="email" placeholder="Email Address" />
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile" />
+                <input type="text" placeholder="Email Subject" />
+            </div>
+
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn" />
+        </form>
+    </section>
+
+    <!--footer section-->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 by Zenande Cewuka </p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+
+    <!--scroll reveal-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--typed js-->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!--js design-->
+    <script src="script.js"></script>
+</body>
+</html>
